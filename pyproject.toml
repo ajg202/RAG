@@ -20,8 +20,10 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
 "pytest",
-"python-multipart"
+"python-multipart",
+"httpx"
 ]
+ui = ["streamlit"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
